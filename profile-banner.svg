@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="title description">
+  <title id="title">Yash Agarwal — Full-stack and interactive web development</title>
+  <desc id="description">Navy banner with a mint-green isometric illustration.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0B1326"/>
+      <stop offset="1" stop-color="#112D3B"/>
+    </linearGradient>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#19384B"/>
+      <stop offset="1" stop-color="#154D4F"/>
+    </linearGradient>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#86AEB9" opacity=".18"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="300" rx="25"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="300" fill="url(#background)"/>
+    <path d="M645 0H1120V300H530Z" fill="url(#dots)"/>
+    <g fill="none" stroke="#5BB7AA" opacity=".28">
+      <circle cx="865" cy="150" r="92"/>
+      <circle cx="865" cy="150" r="126"/>
+      <circle cx="865" cy="150" r="160"/>
+      <path d="M607 150H1120M865 0V300" stroke-dasharray="4 8"/>
+    </g>
+    <g fill="#73EAC8">
+      <circle cx="705" cy="150" r="4"/>
+      <circle cx="991" cy="150" r="4"/>
+      <circle cx="865" cy="58" r="3"/>
+    </g>
+    <g stroke-linejoin="round" stroke-width="1.8">
+      <path d="M742 161L865 97L988 161L865 225Z" fill="#0C2638" stroke="#377988"/>
+      <path d="M742 161V179L865 243L988 179V161L865 225Z" fill="#102D40" stroke="#377988"/>
+      <path d="M763 123L865 70L967 123L865 176Z" fill="url(#tile)" stroke="#77ECD0"/>
+      <path d="M763 123V148L865 201V176Z" fill="#18364B" stroke="#58ABA9"/>
+      <path d="M865 176V201L967 148V123Z" fill="#154648" stroke="#58ABA9"/>
+      <path d="M791 123L865 85L939 123L865 161Z" fill="none" stroke="#70DFCB" opacity=".45"/>
+      <path d="M847 112L823 124L847 136M883 112L907 124L883 136M875 107L855 141" fill="none" stroke="#A0FFE2" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <rect x="64" y="64" width="58" height="5" rx="2.5" fill="#79F0CC"/>
+    <text x="60" y="152" fill="#F3F8FF" font-family="system-ui, sans-serif" font-size="75" font-weight="750" letter-spacing="-3">Yash Agarwal</text>
+    <text x="64" y="204" fill="#9FF1DB" font-family="system-ui, sans-serif" font-size="27" font-weight="500">Full-stack &amp; interactive web development</text>
+  </g>
+  <rect x="1" y="1" width="1118" height="298" rx="24" fill="none" stroke="#53738B" stroke-opacity=".72" stroke-width="2"/>
+</svg>
