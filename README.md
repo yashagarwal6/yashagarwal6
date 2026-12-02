@@ -1,18 +1,26 @@
-# Yash Agarwal
+![Yash Agarwal — Full-stack and interactive web development](./profile-banner.svg)
 
-**Computer science student building full-stack web apps and interactive web experiences.**
+**[Portfolio](https://yash-agarwal-portfolio-seven.vercel.app/)** &nbsp;·&nbsp; [Selected projects](#selected-projects) &nbsp;·&nbsp; [Open source](#open-source)
 
-I’m pursuing a B.Tech in Computer Science & Engineering at AKTU and looking for a software development internship.
+## About me
 
-[**Portfolio**](https://yash-agarwal-portfolio-seven.vercel.app/) · [**Repositories**](https://github.com/yashagarwal6?tab=repositories)
+I’m a B.Tech Computer Science & Engineering student at AKTU. I build full-stack apps, browser games, and interactive 3D experiences, and I’m open to software development internships.
 
 ## Selected projects
 
-| Project | What I built | Demo |
+| Project | What it does | Explore |
 | :--- | :--- | :--- |
-| [Campus Placement System](https://github.com/yashagarwal6/campus-placement-system) | A placement web app built with Node.js, Express, MongoDB, and EJS. | [Open demo](https://campus-placement-system-delta.vercel.app/) |
-| [Udbhav 3D](https://github.com/yashagarwal6/Udbhav) | An interactive 3D web experience built with React Three Fiber and GSAP. | [Open demo](https://udbhav3d.netlify.app/) |
-| [Recipe Finder](https://github.com/yashagarwal6/ps2-recipe-finder) | A React app for searching and discovering recipes. | [Open demo](https://ps2-recipe-finder-delta.vercel.app/) |
+| **TwinToken** | A JavaScript puzzle platformer released as *Split Second*, with echo and rift mechanics. | [Play](https://twin-token.vercel.app/) · [Code](https://github.com/yashagarwal6/TwinToken) |
+| **Udbhav 3D** | An interactive 3D web experience built with React Three Fiber and GSAP. | [Live](https://udbhav3d.netlify.app/) · [Code](https://github.com/yashagarwal6/Udbhav) |
+| **Recipe Finder** | A React app for finding and exploring recipes. | [Live](https://ps2-recipe-finder-delta.vercel.app/) · [Code](https://github.com/yashagarwal6/ps2-recipe-finder) |
+
+## Tech stack
+
+**Web development**  
+![JavaScript](https://img.shields.io/badge/JavaScript-254155?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-254155?style=flat-square&logo=react&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-254155?style=flat-square&logo=threedotjs&logoColor=white) ![GSAP](https://img.shields.io/badge/GSAP-254155?style=flat-square&logo=gsap&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-254155?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-254155?style=flat-square&logo=mongodb&logoColor=white)
+
+**Programming and data**  
+![C++](https://img.shields.io/badge/C%2B%2B-17614F?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-17614F?style=flat-square&logo=python&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-17614F?style=flat-square&logo=numpy&logoColor=white)
 
 ## Open source
 
